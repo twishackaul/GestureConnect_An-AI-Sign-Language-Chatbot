@@ -2,7 +2,9 @@ import cv2
 import time
 from collections import deque
 import mediapipe as mp
-from slr import extract_features, model
+from slr import extract_features, load_model
+
+model = load_model()
 
 
 # Label map for predictions

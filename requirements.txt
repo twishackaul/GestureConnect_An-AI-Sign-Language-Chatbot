@@ -1,7 +1,12 @@
-pip install tensorflow :: pip install tensorflow==2.15.0 --force-reinstall
-pip install -U langchain-community
-pip install pypdf
-cmake --version (if not installed, install cmake from https://cmake.org/download/)
-python -m pip install --upgrade pip setuptools
-git --version (if not installed, install git from https://git-scm.com/downloads)
-pip install llama-cpp-python
+chromadb>=0.5,<2
+langchain>=0.3,<0.4
+langchain-community>=0.3,<0.4
+langchain-core>=0.3,<1
+langchain-text-splitters>=0.3,<1
+llama-cpp-python>=0.3,<1
+mediapipe>=0.10.11,<0.11
+numpy>=1.26,<2
+opencv-python>=4.8,<5
+pypdf>=4,<6
+scikit-learn>=1.4,<2
+sentence-transformers>=3,<6
