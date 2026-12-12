@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+asl_model_new.pkl
+chroma_db/
+data/
